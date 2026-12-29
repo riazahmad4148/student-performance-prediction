@@ -141,3 +141,7 @@ Riaz Ahmad
 BS Computer Science
 
 Project: Student Performance Prediction Using Machine Learning
+
+## 14. Application Screenshot
+
+![Student Performance Prediction Application](app_screenshot.png)
